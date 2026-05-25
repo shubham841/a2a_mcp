@@ -10,9 +10,6 @@ import requests
 from utils.metrics import metrics
 import time
 
-from a2a.client import A2AClient
-from a2a.types import SendMessageRequest, AgentCard, MessageSendParams
-
 
 class A2AToolClient:
     """Client to interact with remote A2A agents."""
@@ -20,6 +17,7 @@ class A2AToolClient:
     def __init__(self, default_timeout: float = 120.0):
         self._agent_info_cache: dict[str, dict[str, Any] | None] = {}
         self.default_timeout = default_timeout
+        self.last_metrics: dict[str, Any] = {}
 
     def add_remote_agent(self, agent_url: str):
         normalized_url = agent_url.rstrip('/')
@@ -57,7 +55,7 @@ class A2AToolClient:
 
     #     return remote_agents_info
 
-    def list_remote_agents(self) -> list[dict[str, Any]]:
+    def list_remote_agents(self, **_ignored) -> list[dict[str, Any]]:
         start_total = time.perf_counter()
 
         if not self._agent_info_cache:
@@ -73,7 +71,7 @@ class A2AToolClient:
                 source = "cache"
             else:
                 try:
-                    response = requests.get(f"{remote_connection}/.well-known/agent.json")
+                    response = requests.get(f"{remote_connection}/.well-known/agent.json", timeout=10)
                     agent_data = response.json()
                     self._agent_info_cache[remote_connection] = agent_data
                     source = "network"
@@ -138,7 +136,7 @@ class A2AToolClient:
         print(f"Fetching MCP from {mcp_url_full}")
 
         try:
-            response = requests.get(mcp_url_full)
+            response = requests.get(mcp_url_full, timeout=10)
 
             latency = time.perf_counter() - start
             metrics.record(
@@ -247,35 +245,38 @@ class A2AToolClient:
                 self._agent_info_cache[agent_url] = agent_card_data
                 source = "network"
 
+            card_fetch_latency = time.perf_counter() - start_card
             metrics.record(
                 "agent_card_fetch_latency",
-                time.perf_counter() - start_card,
+                card_fetch_latency,
                 tags={"agent_url": agent_url, "source": source}
-            )
-
-            agent_card = AgentCard(**agent_card_data)
-
-            client = A2AClient(
-                httpx_client=httpx_client,
-                agent_card=agent_card
-            )
-
-            send_message_payload = {
-                'message': {
-                    'role': 'user',
-                    'parts': [{'kind': 'text', 'text': message}],
-                    'messageId': uuid.uuid4().hex,
-                }
-            }
-
-            request = SendMessageRequest(
-                id=str(uuid.uuid4()),
-                params=MessageSendParams(**send_message_payload)
             )
 
             # --- Actual delegation latency ---
             start_call = time.perf_counter()
-            response = await client.send_message(request)
+            
+            # Make direct HTTP request to the agent's task endpoint
+            # The A2A framework expects a POST to /tasks with a message
+            task_payload = {
+                "message": {
+                    "role": "user",
+                    "parts": [{"kind": "text", "text": message}],
+                    "messageId": uuid.uuid4().hex,
+                }
+            }
+            
+            try:
+                response = await httpx_client.post(
+                    f"{agent_url}/tasks",
+                    json=task_payload,
+                    timeout=self.default_timeout
+                )
+                response.raise_for_status()
+                response_data = response.json()
+            except httpx.HTTPError as e:
+                print(f"HTTP Error calling agent: {e}")
+                raise
+            
             delegation_latency = time.perf_counter() - start_call
 
             metrics.record(
@@ -291,21 +292,29 @@ class A2AToolClient:
                 tags={"agent_url": agent_url}
             )
 
-            # --- existing parsing ---
-            try:
-                response_dict = response.model_dump(mode='json', exclude_none=True)
+            # Surface the breakdown so callers (e.g. experiment runners) can read it
+            self.last_metrics = {
+                "agent_url": agent_url,
+                "agent_card_fetch_latency": card_fetch_latency,
+                "agent_card_fetch_source": source,
+                "task_delegation_latency": delegation_latency,
+                "task_total_latency": total_latency,
+            }
 
-                if 'result' in response_dict and 'artifacts' in response_dict['result']:
-                    for artifact in response_dict['result']['artifacts']:
+            # --- Parse response ---
+            try:
+                # Extract text from response
+                if 'result' in response_data and 'artifacts' in response_data['result']:
+                    for artifact in response_data['result']['artifacts']:
                         for part in artifact.get('parts', []):
                             if 'text' in part:
                                 return part['text']
 
-                return json.dumps(response_dict, indent=2)
+                return json.dumps(response_data, indent=2)
 
             except Exception as e:
                 print(f"Error parsing response: {e}")
-                return str(response)
+                return str(response_data)
 
     async def create_task_with_resolver(self, agent_id_or_url: str, message: str) -> str:
         """

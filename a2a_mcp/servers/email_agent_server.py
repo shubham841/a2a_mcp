@@ -22,19 +22,8 @@ def create_email_agent_server(host="localhost", port=10021):
         description="Writes both formal and informal emails based on user requests",
         skills=[
             AgentSkill(
-                id="write_email",
                 name="Write an Email",
                 description="Composes a formal or informal email based on the user's input and tone preference.",
-                tags=[
-                    "email", "write email", "compose email", "formal email", 
-                    "informal email", "message writing", "communication", 
-                    "business email", "friendly email"
-                ],
-                examples=[
-                    "Write a formal email to my professor requesting an extension",
-                    "Draft an informal email to a friend about my vacation",
-                    "Send a professional follow-up email after an interview"
-                ],
             )
         ],
         host=host,
@@ -46,15 +35,12 @@ def create_email_agent_server(host="localhost", port=10021):
 
 
 
-main_app = FastAPI()
-
-@main_app.get("/")
-def health():
-    return {"message": "Email Writer Agent server is healthy!"}
-
-
-main_app.mount("/a2a", create_email_agent_server())
-
-
 if __name__ == "__main__":
-    uvicorn.run("servers.email_agent_server:main_app", host="localhost", port=10020, reload=True)
+    main_app = FastAPI()
+
+    @main_app.get("/")
+    def health():
+        return {"message": "Email Writer Agent server is healthy!"}
+
+    main_app.mount("/a2a", create_email_agent_server())
+    uvicorn.run(main_app, host="localhost", port=10021)

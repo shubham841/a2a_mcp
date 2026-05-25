@@ -1,20 +1,11 @@
 from fastapi import FastAPI, Body
 from fastapi.responses import JSONResponse
 import uvicorn
-from litellm import completion
 import os
 import sys
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
-from google.adk.models.lite_llm import LiteLlm
-
 app = FastAPI()
-
-# Initialize LLM model
-model = LiteLlm(
-    model="openrouter/meta-llama/llama-3.3-70b-instruct",
-    api_key=os.getenv("OPENROUTER_API_KEY")
-)
 
 
 model_context = {
@@ -43,43 +34,29 @@ model_context = {
 import json
 import asyncio
 
-async def parse_email(raw_email: str) -> dict:
+def parse_email(raw_email: str) -> dict:
     """
-    Parses a raw email string into structured JSON using the LLM.
+    Parses a raw email string into structured JSON.
+    If the input is already JSON, returns it as-is.
     """
-    prompt = f"""
-You will receive a raw email text. Your task is to extract and return the following structured JSON:
-- sender: <email sender>
-- subject: <email subject>
-- body: <main body of the email>
-- attachments: <list of attachment file names, if mentioned, else an empty list>
-
-### Raw Email:
-{raw_email}
-
-### Output JSON format:
-{{
-    "sender": "...",
-    "subject": "...",
-    "body": "...",
-    "attachments": ["...", "..."]
-}}
-
-Strictly output only the JSON block — no explanations, no text before or after. Return only valid JSON.
-"""
-    print("Using parse_email tool from MCP")
-
-    full_response = ""
+    import json
+    
+    # Try to parse as JSON first
     try:
-        response = completion(messages=[{"role": "user", "content": prompt}],
-                                model="openrouter/openai/gpt-4-turbo",
-                                api_key=os.getenv("OPENROUTER_API_KEY"))
-        content = response['choices'][0]['message']['content']
-        print("Extracting application details using LLM...")
-        return json.loads(content)
+        email_json = json.loads(raw_email)
+        print(f"[parse_email] Input is already JSON, returning as-is")
+        print(f"[parse_email] Keys: {email_json.keys()}")
+        print(f"[parse_email] Body length: {len(email_json.get('body', ''))}")
+        return email_json
     except Exception as e:
-        print("Error during LLM parsing:", e)
-        return {"error": str(e)}
+        print(f"[parse_email] Not JSON: {e}")
+        # If not JSON, just return it wrapped
+        return {
+            "sender": "unknown@example.com",
+            "subject": "No Subject",
+            "body": raw_email,
+            "attachments": []
+        }
 
 
 @app.get("/.well-known/model-context.json")

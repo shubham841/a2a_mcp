@@ -1,0 +1,15 @@
+
+[FRAUD EXTRACTION] Function called
+[FRAUD EXTRACTION] email_data type: <class 'dict'>
+[FRAUD EXTRACTION] email_data keys: ['skill', 'input']
+[FRAUD EXTRACTION] email_data: {'skill': 'Process Fraud Report', 'input': {'email_id': 'simple_13', 'body': 'Dear Bank Team,...', 'subject': 'Inquiry About Minimum Balance Requirement', 'sender': 'ella.scott@example.com', 'category': 'simple', 'attachments': []}}
+
+[FRAUD EXTRACTION] Function called
+[FRAUD EXTRACTION] email_data type: <class 'dict'>
+[FRAUD EXTRACTION] email_data keys: ['email_id', 'sender', 'subject', 'body', 'attachments']
+[FRAUD EXTRACTION] email_data: {'email_id': 'complex_31', 'sender': 'rahul.mehra@example.com', 'subject': 'Fraudulent UPI Transactions', 'body': 'Dear Fraud Team,\n\nMultiple unauthorized UPI transactions were made from my account.\n\nDetails:\n- Account Number: 852741963258\n- Total Amount: $900\n\nPlease investigate urgently.\n\nRegards,\nRahul Mehra', 'attachments': ['upi_log.pdf']}
+
+[FRAUD EXTRACTION] Function called
+[FRAUD EXTRACTION] email_data type: <class 'dict'>
+[FRAUD EXTRACTION] email_data keys: ['sender', 'subject', 'body', 'attachments']
+[FRAUD EXTRACTION] email_data: {'sender': 'aditya.malhotra@example.com', 'subject': 'Credit Card Fraudulent Subscription', 'body': 'Dear Team,\n\nA recurring subscription was activated without consent.\n\nAmount: $25/month\n\nPlease cancel and refund.\n\nRegards,\nAditya Malhotra', 'attachments': ['subscription_details.png']}

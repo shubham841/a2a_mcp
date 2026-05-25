@@ -1,0 +1,283 @@
+{
+  "experiment": "scalability_agent_count",
+  "timestamp": "2026-05-10T18:51:37.481886",
+  "dataset": "email_dataset.json",
+  "config": {
+    "n_emails_per_count": 50,
+    "agent_counts": [
+      1,
+      3,
+      5
+    ],
+    "shuffle": true,
+    "seed": 42
+  },
+  "category_mix": {
+    "simple": 22,
+    "complex": 28
+  },
+  "headline": {
+    "discovery_at_1_agent_ms": 42.03,
+    "discovery_at_5_agents_ms": 208.32,
+    "discovery_scale_factor_1_to_5": 4.96,
+    "mcp_fetch_at_1_agent_ms": 2050.4,
+    "mcp_fetch_at_5_agents_ms": 10249.68,
+    "mcp_fetch_scale_factor_1_to_5": 5.0,
+    "total_at_1_agent_ms": 630.97,
+    "total_at_5_agents_ms": 937.38,
+    "interpretation": "Going from 1 to 5 registered agents: agent discovery grew 4.96x (42.0 -> 208.3 ms avg), MCP fetch grew 5.00x (2050.4 -> 10249.7 ms avg). Total latency went 631.0 -> 937.4 ms. Sample size per agent count is large enough for stable averages."
+  },
+  "by_agent_count": {
+    "1": {
+      "agents_registered": 1,
+      "agents_discovered_avg": 1.0,
+      "succeeded": "50/50",
+      "total_latency_ms": {
+        "count": 50,
+        "avg": 630.97,
+        "median": 596.02,
+        "p95": 838.25,
+        "stddev": 139.9,
+        "min": 526.69,
+        "max": 1438.26
+      },
+      "agent_discovery_latency_ms": {
+        "count": 50,
+        "avg": 42.03,
+        "median": 0.62,
+        "p95": 1.47,
+        "stddev": 289.46,
+        "min": 0.26,
+        "max": 2068.23
+      },
+      "mcp_fetch_latency_ms": {
+        "count": 50,
+        "avg": 2050.4,
+        "median": 2049.5,
+        "p95": 2074.51,
+        "stddev": 14.6,
+        "min": 2022.27,
+        "max": 2080.49
+      },
+      "task_delegation_latency_ms": {
+        "count": 50,
+        "avg": 358.15,
+        "median": 347.52,
+        "p95": 389.19,
+        "stddev": 85.38,
+        "min": 310.49,
+        "max": 935.1
+      },
+      "by_complexity_ms": {
+        "simple": {
+          "count": 22,
+          "avg": 678.72,
+          "median": 617.4,
+          "p95": 953.66,
+          "stddev": 194.87,
+          "min": 541.51,
+          "max": 1438.26
+        },
+        "complex": {
+          "count": 28,
+          "avg": 593.44,
+          "median": 591.35,
+          "p95": 683.59,
+          "stddev": 43.73,
+          "min": 526.69,
+          "max": 700.69
+        }
+      },
+      "complexity_correlation_with_latency": -0.303
+    },
+    "3": {
+      "agents_registered": 3,
+      "agents_discovered_avg": 3.0,
+      "succeeded": "50/50",
+      "total_latency_ms": {
+        "count": 50,
+        "avg": 819.48,
+        "median": 898.62,
+        "p95": 1081.87,
+        "stddev": 197.05,
+        "min": 542.36,
+        "max": 1392.67
+      },
+      "agent_discovery_latency_ms": {
+        "count": 50,
+        "avg": 125.12,
+        "median": 1.45,
+        "p95": 3.97,
+        "stddev": 860.63,
+        "min": 0.46,
+        "max": 6149.45
+      },
+      "mcp_fetch_latency_ms": {
+        "count": 50,
+        "avg": 6144.15,
+        "median": 6141.01,
+        "p95": 6180.33,
+        "stddev": 22.89,
+        "min": 6091.92,
+        "max": 6194.68
+      },
+      "task_delegation_latency_ms": {
+        "count": 50,
+        "avg": 375.97,
+        "median": 361.51,
+        "p95": 412.17,
+        "stddev": 72.7,
+        "min": 330.24,
+        "max": 768.8
+      },
+      "by_complexity_ms": {
+        "simple": {
+          "count": 22,
+          "avg": 758.78,
+          "median": 752.48,
+          "p95": 971.02,
+          "stddev": 184.42,
+          "min": 542.36,
+          "max": 1137.56
+        },
+        "complex": {
+          "count": 28,
+          "avg": 867.17,
+          "median": 912.21,
+          "p95": 1163.4,
+          "stddev": 193.5,
+          "min": 562.2,
+          "max": 1392.67
+        }
+      },
+      "complexity_correlation_with_latency": 0.273
+    },
+    "5": {
+      "agents_registered": 5,
+      "agents_discovered_avg": 5.0,
+      "succeeded": "50/50",
+      "total_latency_ms": {
+        "count": 50,
+        "avg": 937.38,
+        "median": 930.69,
+        "p95": 994.28,
+        "stddev": 27.98,
+        "min": 891.22,
+        "max": 1013.97
+      },
+      "agent_discovery_latency_ms": {
+        "count": 50,
+        "avg": 208.32,
+        "median": 1.81,
+        "p95": 3.16,
+        "stddev": 1444.75,
+        "min": 1.07,
+        "max": 10321.58
+      },
+      "mcp_fetch_latency_ms": {
+        "count": 50,
+        "avg": 10249.68,
+        "median": 10243.98,
+        "p95": 10296.01,
+        "stddev": 33.19,
+        "min": 10177.12,
+        "max": 10338.95
+      },
+      "task_delegation_latency_ms": {
+        "count": 50,
+        "avg": 377.29,
+        "median": 376.37,
+        "p95": 410.0,
+        "stddev": 16.79,
+        "min": 342.87,
+        "max": 416.91
+      },
+      "by_complexity_ms": {
+        "simple": {
+          "count": 22,
+          "avg": 938.62,
+          "median": 932.91,
+          "p95": 984.15,
+          "stddev": 27.94,
+          "min": 891.22,
+          "max": 1002.23
+        },
+        "complex": {
+          "count": 28,
+          "avg": 936.4,
+          "median": 927.86,
+          "p95": 989.88,
+          "stddev": 27.98,
+          "min": 897.82,
+          "max": 1013.97
+        }
+      },
+      "complexity_correlation_with_latency": -0.039
+    }
+  },
+  "scalability_trend": {
+    "agent_counts": [
+      1,
+      3,
+      5
+    ],
+    "agent_discovery_latency_ms_avg": [
+      42.03,
+      125.12,
+      208.32
+    ],
+    "agent_discovery_latency_ms_median": [
+      0.62,
+      1.45,
+      1.81
+    ],
+    "mcp_fetch_latency_ms_avg": [
+      2050.4,
+      6144.15,
+      10249.68
+    ],
+    "mcp_fetch_latency_ms_median": [
+      2049.5,
+      6141.01,
+      10243.98
+    ],
+    "task_delegation_latency_ms_avg": [
+      358.15,
+      375.97,
+      377.29
+    ],
+    "total_latency_ms_avg": [
+      630.97,
+      819.48,
+      937.38
+    ]
+  },
+  "per_agent_cost_ms": {
+    "agent_counts": [
+      1,
+      3,
+      5
+    ],
+    "discovery_ms_per_agent": [
+      42.03,
+      41.71,
+      41.66
+    ],
+    "mcp_fetch_ms_per_agent": [
+      2050.4,
+      2048.05,
+      2049.94
+    ]
+  },
+  "metric_definitions": {
+    "agents_registered": "Number of agents the experiment client knows about (N).",
+    "agents_discovered_avg": "Average number of agents that responded to /.well-known/agent.json. Should equal agents_registered if all servers are healthy.",
+    "total_latency_ms": "End-to-end wall-clock per email (ms): from submitting to receiver until response returned. Should not depend strongly on N.",
+    "agent_discovery_latency_ms": "Time for list_remote_agents() (ms). Expected to grow roughly linearly with N (one agent.json fetch per registered agent).",
+    "mcp_fetch_latency_ms": "Total time across all fetch_mcp() calls (ms). Expected to grow roughly linearly with N (one MCP fetch per registered agent).",
+    "task_delegation_latency_ms": "Time inside the /tasks POST itself (ms). Should be ~constant across N because only one POST is made per email.",
+    "scalability_trend": "Aligned arrays of avg latency vs agent count. Plot directly to show how each metric scales with N.",
+    "per_agent_cost_ms": "Discovery / fetch latency divided by N. If MCP scales linearly, these stay flat across N. If they grow, the protocol is super-linear."
+  },
+  "_note": "All times are milliseconds, rounded to 2 decimals."
+}

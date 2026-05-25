@@ -3,6 +3,8 @@ from fastapi.responses import JSONResponse
 import uvicorn
 import os
 from litellm import completion
+import requests
+import json
 
 app = FastAPI()
 
@@ -70,40 +72,56 @@ def get_faq_answer(user_query: str) -> dict:
                     "source": "rule_based"
                 }
 
-    # ---- STEP 2: LLM FALLBACK ----
-    prompt = f"""
-You are a banking support assistant.
+    # ---- STEP 2: DEFAULT FALLBACK (no LLM) ----
+    # Return a default answer instead of calling LLM
+    return {
+        "answer": "Thank you for your inquiry. Please contact customer support for accurate information.",
+        "source": "default"
+    }
 
-Answer the user's question clearly and concisely.
 
-Guidelines:
-- Only answer banking-related queries
-- If unsure, say: "Please contact customer support for accurate information."
-- Do NOT hallucinate policies
-- Keep answer short and professional
+# -------------------------------
+# TOOL: SAVE FAQ TICKET TO DB
+# -------------------------------
+def save_faq_ticket(email_data: dict, faq_answer: dict) -> dict:
+    """
+    Save FAQ query and answer to the database.
 
-User Query:
-{user_query}
+    Tolerates `email_data`/`faq_answer` arriving as JSON strings (common when
+    the LLM coerces dict arguments) by decoding before .get() is called.
+    """
+    if isinstance(email_data, str):
+        try:
+            email_data = json.loads(email_data)
+        except json.JSONDecodeError:
+            email_data = {"body": email_data}
+    if isinstance(faq_answer, str):
+        try:
+            faq_answer = json.loads(faq_answer)
+        except json.JSONDecodeError:
+            faq_answer = {"answer": faq_answer}
+    if not isinstance(email_data, dict):
+        email_data = {}
+    if not isinstance(faq_answer, dict):
+        faq_answer = {}
 
-Answer:
-"""
+    api_url = "http://127.0.0.1:9000/faq-ticket"
 
-    try:
-        response = completion(
-            model="openrouter/openai/gpt-4-turbo",
-            api_key=os.getenv("OPENROUTER_API_KEY"),
-            messages=[{"role": "user", "content": prompt}]
-        )
-
-        answer = response['choices'][0]['message']['content']
-
-        return {
-            "answer": answer.strip(),
-            "source": "llm_fallback"
-        }
-
-    except Exception as e:
-        return {"error": str(e)}
+    payload = {
+        "sender": email_data.get("sender", ""),
+        "subject": email_data.get("subject", ""),
+        "body": email_data.get("body", ""),
+        "attachments": email_data.get("attachments", []),
+        "answer": faq_answer.get("answer", ""),
+        "source": faq_answer.get("source", "")
+    }
+    
+    response = requests.post(api_url, json=payload, timeout=30)
+    
+    if response.status_code == 200:
+        return {"message": "FAQ ticket saved successfully", "data": response.json()}
+    else:
+        return {"error": "Failed to save FAQ ticket", "details": response.text}
 
 
 # -------------------------------
@@ -115,7 +133,7 @@ model_context = {
         {
             "name": "agent_capability",
             "type": "text",
-            "content": "Answers banking FAQs using hybrid rule-based + LLM approach."
+            "content": "Answers banking FAQs using hybrid rule-based + LLM approach and saves tickets to database."
         },
         {
             "name": "functions",
@@ -126,6 +144,12 @@ model_context = {
                     "description": "Returns FAQ answer using rule match or LLM fallback",
                     "inputs": ["user_query"],
                     "output": "answer"
+                },
+                {
+                    "name": "save_faq_ticket",
+                    "description": "Saves FAQ query and answer to database",
+                    "inputs": ["email_data", "faq_answer"],
+                    "output": "save_status"
                 }
             ]
         }

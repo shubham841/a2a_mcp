@@ -1,0 +1,134 @@
+{
+  "experiment": "mcp_vs_hardcoded",
+  "timestamp": "2026-05-10T17:54:16.088910",
+  "dataset": "email_dataset.json",
+  "config": {
+    "n_emails_per_mode": 198,
+    "shuffle": true,
+    "seed": 42
+  },
+  "category_mix": {
+    "simple": 98,
+    "complex": 100
+  },
+  "headline": {
+    "without_mcp_total_avg_ms": 571.1,
+    "with_mcp_total_avg_ms": 636.07,
+    "mcp_overhead_ms": 64.97,
+    "mcp_overhead_percent": 11.38,
+    "interpretation": "with_mcp averaged 65.0 ms slower than without_mcp (+11.4%). Of the with_mcp pipeline cost, agent discovery averaged 74.6 ms and MCP fetch averaged 14430.9 ms. Sample size is large enough for the overhead to be informative."
+  },
+  "modes": {
+    "without_mcp": {
+      "succeeded": "198/198",
+      "total_latency_ms": {
+        "count": 198,
+        "avg": 571.1,
+        "median": 543.9,
+        "p95": 807.05,
+        "stddev": 97.32,
+        "min": 505.33,
+        "max": 1200.2
+      },
+      "task_delegation_latency_ms": {
+        "count": 198,
+        "avg": 344.09,
+        "median": 328.48,
+        "p95": 401.66,
+        "stddev": 69.85,
+        "min": 298.65,
+        "max": 976.5
+      },
+      "by_complexity_ms": {
+        "simple": {
+          "count": 98,
+          "avg": 577.49,
+          "median": 543.11,
+          "p95": 819.43,
+          "stddev": 102.55,
+          "min": 512.07,
+          "max": 1106.11
+        },
+        "complex": {
+          "count": 100,
+          "avg": 564.84,
+          "median": 544.5,
+          "p95": 699.18,
+          "stddev": 91.48,
+          "min": 505.33,
+          "max": 1200.2
+        }
+      },
+      "complexity_correlation_with_latency": -0.065
+    },
+    "with_mcp": {
+      "succeeded": "198/198",
+      "total_latency_ms": {
+        "count": 198,
+        "avg": 636.07,
+        "median": 609.91,
+        "p95": 799.33,
+        "stddev": 107.03,
+        "min": 523.86,
+        "max": 1200.87
+      },
+      "task_delegation_latency_ms": {
+        "count": 198,
+        "avg": 388.98,
+        "median": 360.52,
+        "p95": 508.56,
+        "stddev": 93.11,
+        "min": 314.91,
+        "max": 964.47
+      },
+      "by_complexity_ms": {
+        "simple": {
+          "count": 98,
+          "avg": 624.13,
+          "median": 606.32,
+          "p95": 741.86,
+          "stddev": 91.88,
+          "min": 523.86,
+          "max": 1089.55
+        },
+        "complex": {
+          "count": 100,
+          "avg": 647.77,
+          "median": 618.45,
+          "p95": 907.58,
+          "stddev": 118.88,
+          "min": 524.1,
+          "max": 1200.87
+        }
+      },
+      "complexity_correlation_with_latency": 0.11,
+      "agent_discovery_latency_ms": {
+        "count": 198,
+        "avg": 74.63,
+        "median": 1.55,
+        "p95": 3.11,
+        "stddev": 1023.97,
+        "min": 0.7,
+        "max": 14446.69
+      },
+      "mcp_fetch_latency_ms": {
+        "count": 198,
+        "avg": 14430.87,
+        "median": 14432.44,
+        "p95": 14496.31,
+        "stddev": 41.09,
+        "min": 14284.51,
+        "max": 14552.57
+      }
+    }
+  },
+  "metric_definitions": {
+    "total_latency_ms": "End-to-end wall-clock time per email (ms): time from submitting to receiver until response returned.",
+    "task_delegation_latency_ms": "Time inside the /tasks POST itself (ms). Excludes any pre-call discovery or card fetching. The actual work (LLM call, DB write).",
+    "agent_discovery_latency_ms": "Time for list_remote_agents() (ms). Only present in with_mcp mode. First call is slow (cold cache fetches all agent.json files); subsequent calls are sub-millisecond cache hits.",
+    "mcp_fetch_latency_ms": "Total time across all fetch_mcp() calls per email (ms). Only present in with_mcp mode. Each registered agent's MCP is fetched separately.",
+    "by_complexity_ms": "Total-latency stats split by complexity tier (simple vs complex emails).",
+    "complexity_correlation_with_latency": "Pearson r between complexity (0=simple, 1=complex) and total_latency. Range -1..+1. Magnitude > 0.3 is meaningful at n>=30."
+  },
+  "_note": "All times are milliseconds, rounded to 2 decimals."
+}

@@ -1,11 +1,18 @@
 from google.adk.agents import Agent
 from google.adk.models.lite_llm import LiteLlm
 import os
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
 
 from clients.a2a_tool_client import A2AToolClient
 
+# Set OpenRouter as the API base for LiteLLM
+os.environ["OPENAI_API_BASE"] = "https://openrouter.ai/api/v1"
+
 model = LiteLlm(
-    model="openrouter/openai/gpt-4-turbo",
+    model="openrouter/openai/gpt-4o-mini",
     api_key=os.getenv("OPENROUTER_API_KEY")
 )
 
@@ -26,17 +33,19 @@ You are the **Email Categorizer Agent** — your job is to classify structured e
   - `subject`
   - `body`
   - `attachments`
-- Classify the email into ONE of these 4 categories:
-    1. **Credit Card Application**
-    2. **Loan Approval Request**
-    3. **Fraud / Dispute / Customer Support**
-    4. **Credit Card Limit Extension / Due Date Change**
+- Classify the email into ONE of these 5 categories:
+    1. **Credit Card Application** → Credit_Application_Agent
+    2. **Fraud / Dispute / Unauthorized Transaction** → Fraud_Reporting_Agent
+    3. **General Banking FAQ** → FAQ_Agent
+    4. **Loan Inquiry** → Loan_Inquiry_Agent
+    5. **Banking Support / Troubleshooting** → Banking_Support_Agent
 
 - Use these **tags as reference**:
-    - **Credit Card Application:** ["apply", "credit card", "application"]
-    - **Loan Approval Request:** ["loan", "approval", "apply for loan"]
-    - **Fraud / Dispute / Customer Support:** ["fraud", "dispute", "unauthorized", "support"]
-    - **Credit Card Limit Extension / Due Date Change:** ["increase limit", "limit extension", "due date change", "repayment schedule"]
+    - **Credit Card Application:** ["apply", "credit card", "application", "new card", "issue card"]
+    - **Fraud / Dispute / Unauthorized Transaction:** ["fraud", "dispute", "unauthorized", "scam", "phishing", "card skimming"]
+    - **General Banking FAQ:** ["how to", "what is", "policy", "minimum balance", "interest rate", "general question", "approval time"]
+    - **Loan Inquiry:** ["loan", "personal loan", "home loan", "car loan", "education loan", "emi", "loan eligibility", "loan documents"]
+    - **Banking Support / Troubleshooting:** ["debit card", "atm", "net banking", "mobile banking", "password reset", "kyc", "account opening", "transaction delay", "branch", "blocked card"]
 
 ---
 

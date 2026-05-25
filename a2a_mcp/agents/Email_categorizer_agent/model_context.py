@@ -11,7 +11,7 @@ app = FastAPI()
 
 # Initialize LLM model
 model = LiteLlm(
-    model="openrouter/openai/gpt-4-turbo",
+    model="openrouter/openai/gpt-4o-mini",
     api_key=os.getenv("OPENROUTER_API_KEY")
 )
 
@@ -36,12 +36,12 @@ model_context = {
         {
             "name": "category_agent_mapping",
             "type": "dictionary",
-            "content": [
-                "Credit Card Application",
-                "Loan Approval Request",
-                "Fraud / Dispute / Customer Support",
-                "Credit Card Limit Extension / Due Date Change"
-            ]
+            "content": {
+                "Credit Card Application": "Credit Application Agent",
+                "Loan Approval Request": "Credit Application Agent",
+                "Fraud / Dispute / Customer Support": "Fraud Reporting Agent",
+                "Credit Card Limit Extension / Due Date Change": "Credit Application Agent"
+            }
         }
     ]
 }

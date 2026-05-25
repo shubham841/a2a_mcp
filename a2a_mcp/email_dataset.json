@@ -7,7 +7,10 @@
     "body": "Dear Bank Team,\n\nI would like to apply for a new credit card. I am currently self-employed with a monthly income of $7000. I already have a business credit card but need a personal one with enhanced travel benefits.\n\nHere are my details:\n- Full Name: Ayesha Khan\n- Contact Number: +1987654321\n- Address: 456 Elm Avenue, Rivertown\n- Employment Type: Self-Employed\n- Monthly Income: $7000\n- Existing Credit Card: Yes\n- Requested Credit Limit: $20000\n\nPlease find my identification documents attached.\n\nThanks,\nAyesha Khan",
     "recipients": [],
     "cc": [],
-    "attachments": ["passport_scan.pdf", "utility_bill.pdf"]
+    "attachments": [
+      "passport_scan.pdf",
+      "utility_bill.pdf"
+    ]
   },
   {
     "id": "complex_2",
@@ -17,7 +20,10 @@
     "body": "Dear Fraud Investigation Team,\n\nI am reporting a suspicious transaction that occurred on my credit card account. I received an alert for a charge of $620 from a merchant I've never interacted with.\n\nHere are my details:\n- Full Name: Neha Singh\n- Email: neha.singh@example.com\n- Contact Number: +919001234567\n- Account Number: 532410987654\n- Fraud Type: Credit Card Misuse\n- Transaction Details: $620 charge at 'ShopNow Inc.' on 2025-07-25\n- Reported Date: 2025-07-29\n\nPlease look into this urgently.\n\nRegards,\nNeha Singh",
     "recipients": [],
     "cc": [],
-    "attachments": ["credit_card_statement.pdf", "suspicious_transaction.png"]
+    "attachments": [
+      "credit_card_statement.pdf",
+      "suspicious_transaction.png"
+    ]
   },
   {
     "id": "simple_1",
@@ -27,7 +33,10 @@
     "body": "Dear Bank Team,\n\nI would like to apply for a new credit card. I am currently salaried with a monthly income of $5000. I have an existing credit card but would like an additional one with a higher limit.\n\nHere are my details:\n- Full Name: John Doe\n- Contact Number: +1234567890\n- Address: 123 Main Street, Springfield\n- Employment Type: Salaried\n- Monthly Income: $5000\n- Existing Credit Card: Yes\n- Requested Credit Limit: $15000\n\nPlease find my identification documents attached.\n\nThanks,\nJohn Doe",
     "recipients": [],
     "cc": [],
-    "attachments": ["id_proof.pdf", "address_proof.pdf"]
+    "attachments": [
+      "id_proof.pdf",
+      "address_proof.pdf"
+    ]
   },
   {
     "id": "simple_2",
@@ -57,7 +66,10 @@
     "body": "Dear Loan Department,\n\nI am interested in applying for a home loan to purchase a residential property. I would like to understand the eligibility requirements and start the application process.\n\nHere are my details:\n- Full Name: Arjun Mehta\n- Contact Number: +919911223344\n- Address: 78 Park Residency, New Delhi\n- Employment Type: Salaried\n- Employer: TechSolutions Pvt Ltd\n- Monthly Income: $8500\n- Requested Loan Amount: $150000\n\nI have attached my salary slips and identification documents for verification.\n\nRegards,\nArjun Mehta",
     "recipients": [],
     "cc": [],
-    "attachments": ["salary_slip.pdf", "government_id.pdf"]
+    "attachments": [
+      "salary_slip.pdf",
+      "government_id.pdf"
+    ]
   },
   {
     "id": "complex_4",
@@ -67,7 +79,9 @@
     "body": "Dear Customer Service,\n\nI noticed an incorrect service charge of $75 on my recent bank statement which I do not believe should have been applied to my account.\n\nHere are my details:\n- Full Name: Linda Garcia\n- Account Number: 459823176540\n- Contact Number: +14085551234\n- Transaction Date: 2025-08-02\n- Charge Description: Monthly Service Fee\n- Amount Charged: $75\n\nI have attached the statement highlighting the charge for your review.\n\nPlease investigate and reverse the charge if it was applied incorrectly.\n\nSincerely,\nLinda Garcia",
     "recipients": [],
     "cc": [],
-    "attachments": ["bank_statement_august.pdf"]
+    "attachments": [
+      "bank_statement_august.pdf"
+    ]
   },
   {
     "id": "complex_5",
@@ -77,9 +91,12 @@
     "body": "Dear Bank Team,\n\nI would like to initiate an international wire transfer to a supplier for a business payment.\n\nHere are the details:\n- Full Name: Mohammed Ali\n- Account Number: 908712345678\n- Contact Number: +971501234567\n- Recipient Name: Global Trade Ltd\n- Recipient Bank: HSBC London\n- SWIFT Code: HBUKGB4B\n- Transfer Amount: $12000\n- Purpose of Transfer: Business Payment\n\nPlease let me know if any additional documentation is required to process this transaction.\n\nRegards,\nMohammed Ali",
     "recipients": [],
     "cc": [],
-    "attachments": ["invoice_payment.pdf", "business_contract.pdf"]
+    "attachments": [
+      "invoice_payment.pdf",
+      "business_contract.pdf"
+    ]
   },
- {
+  {
     "id": "simple_4",
     "category": "simple",
     "sender": "alex.turner@example.com",
@@ -88,8 +105,8 @@
     "recipients": [],
     "cc": [],
     "attachments": []
-    },
-    {
+  },
+  {
     "id": "simple_5",
     "category": "simple",
     "sender": "sophia.lee@example.com",
@@ -98,8 +115,8 @@
     "recipients": [],
     "cc": [],
     "attachments": []
-    },
-    {
+  },
+  {
     "id": "simple_6",
     "category": "simple",
     "sender": "liam.brown@example.com",
@@ -108,8 +125,8 @@
     "recipients": [],
     "cc": [],
     "attachments": []
-    },
-    {
+  },
+  {
     "id": "simple_7",
     "category": "simple",
     "sender": "olivia.davis@example.com",
@@ -118,8 +135,8 @@
     "recipients": [],
     "cc": [],
     "attachments": []
-    },
-    {
+  },
+  {
     "id": "simple_8",
     "category": "simple",
     "sender": "ethan.white@example.com",
@@ -128,8 +145,8 @@
     "recipients": [],
     "cc": [],
     "attachments": []
-    },
-    {
+  },
+  {
     "id": "simple_9",
     "category": "simple",
     "sender": "ava.thomas@example.com",
@@ -138,8 +155,8 @@
     "recipients": [],
     "cc": [],
     "attachments": []
-    },
-    {
+  },
+  {
     "id": "simple_10",
     "category": "simple",
     "sender": "daniel.hall@example.com",
@@ -148,8 +165,8 @@
     "recipients": [],
     "cc": [],
     "attachments": []
-    },
-    {
+  },
+  {
     "id": "simple_11",
     "category": "simple",
     "sender": "mia.clark@example.com",
@@ -158,8 +175,8 @@
     "recipients": [],
     "cc": [],
     "attachments": []
-    },
-    {
+  },
+  {
     "id": "simple_12",
     "category": "simple",
     "sender": "noah.adams@example.com",
@@ -168,8 +185,8 @@
     "recipients": [],
     "cc": [],
     "attachments": []
-    },
-    {
+  },
+  {
     "id": "simple_13",
     "category": "simple",
     "sender": "ella.scott@example.com",
@@ -178,8 +195,8 @@
     "recipients": [],
     "cc": [],
     "attachments": []
-},
-    {
+  },
+  {
     "id": "complex_6",
     "category": "complex",
     "sender": "rohit.verma@example.com",
@@ -187,9 +204,11 @@
     "body": "Dear Loan Department,\n\nI would like to make a partial prepayment toward my home loan.\n\nDetails:\n- Full Name: Rohit Verma\n- Loan Account Number: 9988776655\n- Prepayment Amount: $10000\n\nPlease inform me of the process and any charges.\n\nRegards,\nRohit Verma",
     "recipients": [],
     "cc": [],
-    "attachments": ["loan_statement.pdf"]
-    },
-    {
+    "attachments": [
+      "loan_statement.pdf"
+    ]
+  },
+  {
     "id": "complex_7",
     "category": "complex",
     "sender": "isabella.martin@example.com",
@@ -197,9 +216,11 @@
     "body": "Dear Fraud Investigation Team,\n\nI noticed an international charge of $430 that I did not authorize.\n\nDetails:\n- Full Name: Isabella Martin\n- Account Number: 785412369874\n- Merchant: GlobalShop Ltd\n- Date: 2025-08-05\n\nPlease investigate.\n\nRegards,\nIsabella Martin",
     "recipients": [],
     "cc": [],
-    "attachments": ["transaction_record.pdf"]
-    },
-    {
+    "attachments": [
+      "transaction_record.pdf"
+    ]
+  },
+  {
     "id": "complex_8",
     "category": "complex",
     "sender": "karan.malhotra@example.com",
@@ -207,9 +228,12 @@
     "body": "Dear Bank Team,\n\nI would like to open a business account for my startup.\n\nDetails:\n- Full Name: Karan Malhotra\n- Company Name: TechNova Solutions\n- Annual Revenue: $120000\n\nDocuments attached.\n\nThanks,\nKaran Malhotra",
     "recipients": [],
     "cc": [],
-    "attachments": ["company_registration.pdf","tax_certificate.pdf"]
-    },
-    {
+    "attachments": [
+      "company_registration.pdf",
+      "tax_certificate.pdf"
+    ]
+  },
+  {
     "id": "complex_9",
     "category": "complex",
     "sender": "sara.wilson@example.com",
@@ -217,9 +241,12 @@
     "body": "Dear Loan Team,\n\nI would like to apply for a mortgage loan.\n\nDetails:\n- Full Name: Sara Wilson\n- Monthly Income: $9000\n- Loan Amount Requested: $200000\n\nDocuments attached.\n\nRegards,\nSara Wilson",
     "recipients": [],
     "cc": [],
-    "attachments": ["income_proof.pdf","tax_returns.pdf"]
-    },
-    {
+    "attachments": [
+      "income_proof.pdf",
+      "tax_returns.pdf"
+    ]
+  },
+  {
     "id": "complex_10",
     "category": "complex",
     "sender": "peter.evans@example.com",
@@ -227,9 +254,11 @@
     "body": "Dear Security Team,\n\nI received alerts regarding multiple login attempts on my account.\n\nDetails:\n- Full Name: Peter Evans\n- Account Number: 654987321456\n\nPlease investigate.\n\nThanks,\nPeter Evans",
     "recipients": [],
     "cc": [],
-    "attachments": ["security_alert.png"]
-    },
-    {
+    "attachments": [
+      "security_alert.png"
+    ]
+  },
+  {
     "id": "complex_11",
     "category": "complex",
     "sender": "harsh.gupta@example.com",
@@ -237,9 +266,11 @@
     "body": "Dear Credit Card Team,\n\nI would like to request an increase in my credit limit.\n\nDetails:\n- Full Name: Harsh Gupta\n- Current Limit: $8000\n- Requested Limit: $15000\n\nRegards,\nHarsh Gupta",
     "recipients": [],
     "cc": [],
-    "attachments": ["income_proof.pdf"]
-    },
-    {
+    "attachments": [
+      "income_proof.pdf"
+    ]
+  },
+  {
     "id": "complex_12",
     "category": "complex",
     "sender": "julia.roberts@example.com",
@@ -248,8 +279,8 @@
     "recipients": [],
     "cc": [],
     "attachments": []
-    },
-    {
+  },
+  {
     "id": "complex_13",
     "category": "complex",
     "sender": "omar.hassan@example.com",
@@ -257,9 +288,11 @@
     "body": "Dear Bank Team,\n\nA business payment I initiated has not yet reached the recipient.\n\nDetails:\n- Full Name: Omar Hassan\n- Transaction Amount: $5000\n\nPlease investigate.\n\nThanks,\nOmar Hassan",
     "recipients": [],
     "cc": [],
-    "attachments": ["invoice.pdf"]
-    },
-    {
+    "attachments": [
+      "invoice.pdf"
+    ]
+  },
+  {
     "id": "complex_14",
     "category": "complex",
     "sender": "victor.nguyen@example.com",
@@ -268,8 +301,8 @@
     "recipients": [],
     "cc": [],
     "attachments": []
-    },
-    {
+  },
+  {
     "id": "complex_15",
     "category": "complex",
     "sender": "anita.desai@example.com",
@@ -277,8 +310,10 @@
     "body": "Dear Loan Department,\n\nDue to recent financial changes, I would like to discuss restructuring my loan repayment schedule.\n\nDetails:\n- Full Name: Anita Desai\n- Loan Account: 963258741852\n\nThanks,\nAnita Desai",
     "recipients": [],
     "cc": [],
-    "attachments": ["loan_details.pdf"]
-    },
+    "attachments": [
+      "loan_details.pdf"
+    ]
+  },
   {
     "id": "simple_16",
     "category": "simple",
@@ -437,7 +472,9 @@
     "body": "Dear Fraud Team,\n\nI noticed multiple unauthorized transactions on my account.\n\nDetails:\n- Account Number: 741258963852\n- Total Amount: $1500\n\nPlease investigate urgently.\n\nRegards,\nDeepak Chopra",
     "recipients": [],
     "cc": [],
-    "attachments": ["transaction_log.pdf"]
+    "attachments": [
+      "transaction_log.pdf"
+    ]
   },
   {
     "id": "complex_17",
@@ -457,7 +494,9 @@
     "body": "Dear Support Team,\n\nI would like to initiate a chargeback for a transaction.\n\nDetails:\n- Amount: $200\n- Merchant: QuickBuy\n\nRegards,\nDaniel Smith",
     "recipients": [],
     "cc": [],
-    "attachments": ["receipt.pdf"]
+    "attachments": [
+      "receipt.pdf"
+    ]
   },
   {
     "id": "complex_19",
@@ -467,7 +506,9 @@
     "body": "Dear Loan Department,\n\nI would like to foreclose my loan.\n\nDetails:\n- Loan Account: 852963741258\n\nRegards,\nFatima Khan",
     "recipients": [],
     "cc": [],
-    "attachments": ["loan_statement.pdf"]
+    "attachments": [
+      "loan_statement.pdf"
+    ]
   },
   {
     "id": "complex_20",
@@ -477,7 +518,9 @@
     "body": "Dear Bank Team,\n\nI was charged twice for the same transaction.\n\nDetails:\n- Amount: $120\n\nPlease resolve.\n\nThanks,\nGeorge Wilson",
     "recipients": [],
     "cc": [],
-    "attachments": ["statement.pdf"]
+    "attachments": [
+      "statement.pdf"
+    ]
   },
   {
     "id": "complex_21",
@@ -487,7 +530,9 @@
     "body": "Dear Bank Team,\n\nI want to apply for a business loan.\n\nDetails:\n- Revenue: $200000\n\nRegards,\nRakesh Sharma",
     "recipients": [],
     "cc": [],
-    "attachments": ["financials.pdf"]
+    "attachments": [
+      "financials.pdf"
+    ]
   },
   {
     "id": "complex_22",
@@ -497,7 +542,9 @@
     "body": "Dear Team,\n\nMy card was used fraudulently.\n\nAmount: $500\n\nRegards,\nSarah Jones",
     "recipients": [],
     "cc": [],
-    "attachments": ["fraud_proof.png"]
+    "attachments": [
+      "fraud_proof.png"
+    ]
   },
   {
     "id": "complex_23",
@@ -517,7 +564,9 @@
     "body": "Dear Loan Team,\n\nI want to refinance my mortgage.\n\nRegards,\nLisa Anderson",
     "recipients": [],
     "cc": [],
-    "attachments": ["mortgage_details.pdf"]
+    "attachments": [
+      "mortgage_details.pdf"
+    ]
   },
   {
     "id": "complex_25",
@@ -527,7 +576,9 @@
     "body": "Dear Bank Team,\n\nRequesting limit increase.\n\nIncome proof attached.\n\nRegards,\nVikram Sethi",
     "recipients": [],
     "cc": [],
-    "attachments": ["salary.pdf"]
+    "attachments": [
+      "salary.pdf"
+    ]
   },
   {
     "id": "complex_26",
@@ -537,7 +588,9 @@
     "body": "Dear Bank Team,\n\nA transaction failed but amount deducted.\n\nPlease resolve.\n\nThanks,\nAnna White",
     "recipients": [],
     "cc": [],
-    "attachments": ["txn_error.png"]
+    "attachments": [
+      "txn_error.png"
+    ]
   },
   {
     "id": "complex_27",
@@ -547,7 +600,9 @@
     "body": "Dear Bank Team,\n\nMy international payment is delayed.\n\nAmount: $8000\n\nThanks,\nYusuf Ali",
     "recipients": [],
     "cc": [],
-    "attachments": ["invoice.pdf"]
+    "attachments": [
+      "invoice.pdf"
+    ]
   },
   {
     "id": "complex_28",
@@ -557,7 +612,9 @@
     "body": "Dear Bank Team,\n\nUnauthorized ATM withdrawal occurred.\n\nAmount: $600\n\nRegards,\nNatalie Green",
     "recipients": [],
     "cc": [],
-    "attachments": ["atm_slip.png"]
+    "attachments": [
+      "atm_slip.png"
+    ]
   },
   {
     "id": "complex_29",
@@ -567,7 +624,9 @@
     "body": "Dear Loan Team,\n\nRequest EMI rescheduling.\n\nThanks,\nRajiv Kumar",
     "recipients": [],
     "cc": [],
-    "attachments": ["loan_doc.pdf"]
+    "attachments": [
+      "loan_doc.pdf"
+    ]
   },
   {
     "id": "complex_30",
@@ -577,7 +636,9 @@
     "body": "Dear Bank Team,\n\nIncorrect subscription charge detected.\n\nAmount: $45\n\nRegards,\nEmma Harris",
     "recipients": [],
     "cc": [],
-    "attachments": ["subscription.png"]
+    "attachments": [
+      "subscription.png"
+    ]
   },
   {
     "id": "complex_31",
@@ -587,7 +648,9 @@
     "body": "Dear Fraud Team,\n\nMultiple unauthorized UPI transactions were made from my account.\n\nDetails:\n- Account Number: 852741963258\n- Total Amount: $900\n\nPlease investigate urgently.\n\nRegards,\nRahul Mehra",
     "recipients": [],
     "cc": [],
-    "attachments": ["upi_log.pdf"]
+    "attachments": [
+      "upi_log.pdf"
+    ]
   },
   {
     "id": "complex_32",
@@ -597,7 +660,9 @@
     "body": "Dear Loan Team,\n\nAn EMI was deducted twice this month.\n\nDetails:\n- Loan Account: 741258963852\n- Amount: $600\n\nPlease reverse the extra deduction.\n\nRegards,\nSonia Gupta",
     "recipients": [],
     "cc": [],
-    "attachments": ["emi_statement.pdf"]
+    "attachments": [
+      "emi_statement.pdf"
+    ]
   },
   {
     "id": "complex_33",
@@ -607,7 +672,9 @@
     "body": "Dear Bank Team,\n\nMy NEFT transfer of $15000 is not credited to the recipient.\n\nDetails:\n- Transaction ID: TXN90876\n\nPlease check.\n\nThanks,\nVikram Rao",
     "recipients": [],
     "cc": [],
-    "attachments": ["transfer_receipt.pdf"]
+    "attachments": [
+      "transfer_receipt.pdf"
+    ]
   },
   {
     "id": "complex_34",
@@ -617,7 +684,9 @@
     "body": "Dear Support Team,\n\nI was overcharged on my credit card.\n\nDetails:\n- Merchant: StyleStore\n- Charged: $320\n- Actual: $200\n\nPlease resolve.\n\nRegards,\nPrerna Kapoor",
     "recipients": [],
     "cc": [],
-    "attachments": ["invoice.pdf"]
+    "attachments": [
+      "invoice.pdf"
+    ]
   },
   {
     "id": "complex_35",
@@ -627,7 +696,9 @@
     "body": "Dear Loan Team,\n\nI would like a top-up on my existing home loan.\n\nDetails:\n- Loan Account: 951753852456\n- Requested Amount: $30000\n\nRegards,\nAmit Sharma",
     "recipients": [],
     "cc": [],
-    "attachments": ["income_docs.pdf"]
+    "attachments": [
+      "income_docs.pdf"
+    ]
   },
   {
     "id": "complex_36",
@@ -637,7 +708,9 @@
     "body": "Dear Bank Team,\n\nATM withdrawal was deducted twice.\n\nAmount: $200\n\nPlease investigate.\n\nThanks,\nNisha Goyal",
     "recipients": [],
     "cc": [],
-    "attachments": ["atm_receipt.png"]
+    "attachments": [
+      "atm_receipt.png"
+    ]
   },
   {
     "id": "complex_37",
@@ -647,7 +720,9 @@
     "body": "Dear Bank Team,\n\nMy business payment failed but amount deducted.\n\nAmount: $4500\n\nPlease resolve.\n\nRegards,\nKaran Sethi",
     "recipients": [],
     "cc": [],
-    "attachments": ["payment_log.pdf"]
+    "attachments": [
+      "payment_log.pdf"
+    ]
   },
   {
     "id": "complex_38",
@@ -667,7 +742,9 @@
     "body": "Dear Team,\n\nA recurring subscription was activated without consent.\n\nAmount: $25/month\n\nPlease cancel and refund.\n\nRegards,\nAditya Malhotra",
     "recipients": [],
     "cc": [],
-    "attachments": ["subscription_details.png"]
+    "attachments": [
+      "subscription_details.png"
+    ]
   },
   {
     "id": "complex_40",
@@ -677,7 +754,9 @@
     "body": "Dear Bank Team,\n\nRTGS transfer not processed.\n\nAmount: $20000\n\nPlease check urgently.\n\nThanks,\nDeepika Jain",
     "recipients": [],
     "cc": [],
-    "attachments": ["rtgs_receipt.pdf"]
+    "attachments": [
+      "rtgs_receipt.pdf"
+    ]
   },
   {
     "id": "complex_41",
@@ -707,7 +786,9 @@
     "body": "Dear Bank Team,\n\nTransferred money to wrong account.\n\nAmount: $1000\n\nPlease assist reversal.\n\nThanks,\nManish Arora",
     "recipients": [],
     "cc": [],
-    "attachments": ["txn_proof.pdf"]
+    "attachments": [
+      "txn_proof.pdf"
+    ]
   },
   {
     "id": "complex_44",
@@ -737,7 +818,9 @@
     "body": "Dear Support,\n\nI want chargeback for undelivered product.\n\nAmount: $150\n\nThanks,\nAnanya Singh",
     "recipients": [],
     "cc": [],
-    "attachments": ["order_receipt.pdf"]
+    "attachments": [
+      "order_receipt.pdf"
+    ]
   },
   {
     "id": "complex_47",
@@ -757,7 +840,9 @@
     "body": "Dear Bank Team,\n\nInsurance premium deducted twice.\n\nAmount: $300\n\nPlease resolve.\n\nThanks,\nGeeta Sharma",
     "recipients": [],
     "cc": [],
-    "attachments": ["policy_doc.pdf"]
+    "attachments": [
+      "policy_doc.pdf"
+    ]
   },
   {
     "id": "complex_49",
@@ -767,7 +852,9 @@
     "body": "Dear Bank Team,\n\nI want to increase my UPI transaction limit.\n\nThanks,\nVivek Das",
     "recipients": [],
     "cc": [],
-    "attachments": ["income_proof.pdf"]
+    "attachments": [
+      "income_proof.pdf"
+    ]
   },
   {
     "id": "complex_50",
@@ -777,7 +864,9 @@
     "body": "Dear Security Team,\n\nSomeone accessed my net banking.\n\nPlease investigate.\n\nRegards,\nShweta Pandey",
     "recipients": [],
     "cc": [],
-    "attachments": ["login_alert.png"]
+    "attachments": [
+      "login_alert.png"
+    ]
   },
   {
     "id": "simple_31",
@@ -1237,7 +1326,9 @@
     "body": "Dear Bank Team,\n\nI want to convert my savings account into a joint account.\n\nDetails:\n- Account Number: 123456789012\n- Joint Holder: Anjali Saxena\n\nRegards,\nRahul Saxena",
     "recipients": [],
     "cc": [],
-    "attachments": ["joint_form.pdf"]
+    "attachments": [
+      "joint_form.pdf"
+    ]
   },
   {
     "id": "complex_52",
@@ -1247,7 +1338,9 @@
     "body": "Dear Bank Team,\n\nMy account has become dormant. Please reactivate it.\n\nDetails:\n- Account Number: 987654321098\n\nThanks,\nAnanya Verma",
     "recipients": [],
     "cc": [],
-    "attachments": ["kyc_doc.pdf"]
+    "attachments": [
+      "kyc_doc.pdf"
+    ]
   },
   {
     "id": "complex_53",
@@ -1257,7 +1350,9 @@
     "body": "Dear Bank Team,\n\nPlease remove lien marked on my account.\n\nDetails:\n- Amount: $2000\n\nRegards,\nKaran Bhatia",
     "recipients": [],
     "cc": [],
-    "attachments": ["lien_doc.pdf"]
+    "attachments": [
+      "lien_doc.pdf"
+    ]
   },
   {
     "id": "complex_54",
@@ -1307,7 +1402,9 @@
     "body": "Dear Bank Team,\n\nThere is a mismatch in my account name across records.\n\nPlease correct.\n\nThanks,\nNidhi Singh",
     "recipients": [],
     "cc": [],
-    "attachments": ["id_proof.pdf"]
+    "attachments": [
+      "id_proof.pdf"
+    ]
   },
   {
     "id": "complex_59",
@@ -1327,7 +1424,9 @@
     "body": "Dear Bank Team,\n\nMy account statement shows incorrect balance.\n\nPlease verify.\n\nThanks,\nSneha Menon",
     "recipients": [],
     "cc": [],
-    "attachments": ["statement.pdf"]
+    "attachments": [
+      "statement.pdf"
+    ]
   },
   {
     "id": "complex_61",
@@ -1357,7 +1456,9 @@
     "body": "Dear Bank Team,\n\nPlease cancel my NACH mandate.\n\nThanks,\nManish Kumar",
     "recipients": [],
     "cc": [],
-    "attachments": ["mandate.pdf"]
+    "attachments": [
+      "mandate.pdf"
+    ]
   },
   {
     "id": "complex_64",
@@ -1407,7 +1508,9 @@
     "body": "Dear Bank Team,\n\nI want to upgrade my credit card.\n\nThanks,\nAnita Agarwal",
     "recipients": [],
     "cc": [],
-    "attachments": ["income.pdf"]
+    "attachments": [
+      "income.pdf"
+    ]
   },
   {
     "id": "complex_69",
@@ -1427,7 +1530,9 @@
     "body": "Dear Bank Team,\n\nLoan tenure is incorrect in records.\n\nPlease correct.\n\nThanks,\nPooja Kapoor",
     "recipients": [],
     "cc": [],
-    "attachments": ["loan_doc.pdf"]
+    "attachments": [
+      "loan_doc.pdf"
+    ]
   },
   {
     "id": "complex_71",
@@ -1437,7 +1542,9 @@
     "body": "Dear Bank Team,\n\nPlease merge my two accounts.\n\nThanks,\nAmitabh Singh",
     "recipients": [],
     "cc": [],
-    "attachments": ["account_details.pdf"]
+    "attachments": [
+      "account_details.pdf"
+    ]
   },
   {
     "id": "complex_72",
@@ -1457,7 +1564,9 @@
     "body": "Dear Bank Team,\n\nIncorrect forex rate applied.\n\nPlease review.\n\nThanks,\nRajat Khanna",
     "recipients": [],
     "cc": [],
-    "attachments": ["txn.pdf"]
+    "attachments": [
+      "txn.pdf"
+    ]
   },
   {
     "id": "complex_74",
@@ -1477,6 +1586,593 @@
     "body": "Dear Bank Team,\n\nTDS deducted incorrectly on my account.\n\nPlease rectify.\n\nThanks,\nRohit Singh",
     "recipients": [],
     "cc": [],
-    "attachments": ["tds_statement.pdf"]
+    "attachments": [
+      "tds_statement.pdf"
+    ]
+  },
+  {
+    "id": "simple_76",
+    "category": "simple",
+    "sender": "samuel.green@example.com",
+    "subject": "Education Loan Documents Required",
+    "body": "Dear Bank,\n\nWhat documents do I need to submit for an education loan application?\n\nThanks,\nSamuel Green",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_77",
+    "category": "simple",
+    "sender": "anita.rao@example.com",
+    "subject": "Personal Loan Interest Rate Inquiry",
+    "body": "Hi,\n\nCan you share the current interest rate range for personal loans?\n\nRegards,\nAnita Rao",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_78",
+    "category": "simple",
+    "sender": "deepak.menon@example.com",
+    "subject": "Loan Tenure Options",
+    "body": "Hello,\n\nWhat are the tenure options available for a personal loan?\n\nThanks,\nDeepak Menon",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_79",
+    "category": "simple",
+    "sender": "priya.kapoor@example.com",
+    "subject": "Pre-payment Penalty on Home Loan",
+    "body": "Hi,\n\nIs there any penalty for pre-paying a home loan before the tenure ends?\n\nRegards,\nPriya Kapoor",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_80",
+    "category": "simple",
+    "sender": "vikram.bhatia@example.com",
+    "subject": "Co-applicant Requirement for Home Loan",
+    "body": "Dear Bank,\n\nIs a co-applicant mandatory for a home loan application?\n\nThanks,\nVikram Bhatia",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_81",
+    "category": "simple",
+    "sender": "sneha.verma@example.com",
+    "subject": "Top-up Loan on Existing Home Loan",
+    "body": "Hello,\n\nCan I get a top-up loan on my existing home loan, and what is the eligibility?\n\nRegards,\nSneha Verma",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_82",
+    "category": "simple",
+    "sender": "harish.nair@example.com",
+    "subject": "Loan Against Fixed Deposit",
+    "body": "Hi,\n\nWhat is the maximum amount I can borrow against my fixed deposit?\n\nThanks,\nHarish Nair",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_83",
+    "category": "simple",
+    "sender": "ritika.shah@example.com",
+    "subject": "Education Loan Moratorium Period",
+    "body": "Dear Bank,\n\nCould you tell me the moratorium period for repayment of an education loan?\n\nRegards,\nRitika Shah",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_84",
+    "category": "simple",
+    "sender": "manish.tiwari@example.com",
+    "subject": "Car Loan Down Payment Question",
+    "body": "Hi,\n\nWhat is the typical down payment percentage required for a new car loan?\n\nThanks,\nManish Tiwari",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_85",
+    "category": "simple",
+    "sender": "neeraj.gupta@example.com",
+    "subject": "Personal Loan Eligibility Check",
+    "body": "Hello,\n\nI earn $4500 per month and want to apply for a $20,000 personal loan. Am I eligible?\n\nRegards,\nNeeraj Gupta",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "complex_76",
+    "category": "complex",
+    "sender": "rajeev.kapoor@example.com",
+    "subject": "Application for Home Loan",
+    "body": "Dear Loan Department,\n\nI would like to apply for a home loan to purchase a flat in Pune. Please find my details below:\n\n- Full Name: Rajeev Kapoor\n- Contact Number: +919812345670\n- Address: 12 Hill View, Pune\n- Employment Type: Salaried\n- Employer: Infotech Pvt Ltd\n- Monthly Income: $7800\n- Property Cost: $180000\n- Requested Loan Amount: $144000\n- Preferred Tenure: 20 years\n\nI have attached salary slips, bank statements, and identification documents.\n\nRegards,\nRajeev Kapoor",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "salary_slip.pdf",
+      "bank_statements.pdf",
+      "pan_card.pdf"
+    ]
+  },
+  {
+    "id": "complex_77",
+    "category": "complex",
+    "sender": "shivani.desai@example.com",
+    "subject": "Personal Loan Application",
+    "body": "Dear Bank Team,\n\nI would like to apply for a personal loan for medical treatment of a family member.\n\n- Full Name: Shivani Desai\n- Contact Number: +919823456701\n- Address: 78 Lotus Apartments, Mumbai\n- Employment Type: Salaried\n- Employer: HealthCare Solutions\n- Monthly Income: $5200\n- Requested Loan Amount: $25000\n- Preferred Tenure: 5 years\n- Purpose: Medical Treatment\n\nRelevant documents are attached.\n\nThanks,\nShivani Desai",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "salary_slip.pdf",
+      "id_proof.pdf",
+      "medical_estimate.pdf"
+    ]
+  },
+  {
+    "id": "complex_78",
+    "category": "complex",
+    "sender": "ankit.bhardwaj@example.com",
+    "subject": "Education Loan for Master's Abroad",
+    "body": "Dear Loan Officer,\n\nI have received an admission offer from the University of Edinburgh and would like to apply for an education loan.\n\n- Full Name: Ankit Bhardwaj\n- Contact Number: +447123456789\n- Address: 22 College Road, Bengaluru\n- University: University of Edinburgh, UK\n- Course: MSc Computer Science\n- Course Duration: 1 year\n- Total Cost (Tuition + Living): $45000\n- Requested Loan Amount: $40000\n- Co-applicant: Father (Mr. Mahesh Bhardwaj)\n\nAdmission letter, fee structure and co-applicant ITRs are attached.\n\nRegards,\nAnkit Bhardwaj",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "admission_letter.pdf",
+      "fee_structure.pdf",
+      "co_applicant_itr.pdf"
+    ]
+  },
+  {
+    "id": "complex_79",
+    "category": "complex",
+    "sender": "siddharth.jain@example.com",
+    "subject": "Car Loan Application - New Sedan Purchase",
+    "body": "Dear Bank Team,\n\nI plan to purchase a new sedan and would like to apply for a car loan.\n\n- Full Name: Siddharth Jain\n- Contact Number: +919900112233\n- Address: 105 Green Meadows, Hyderabad\n- Employment Type: Salaried\n- Monthly Income: $6300\n- Vehicle: 2025 Honda City\n- On-Road Price: $24000\n- Down Payment: $4000\n- Requested Loan Amount: $20000\n- Preferred Tenure: 5 years\n\nQuotation from the dealer and salary slips are attached.\n\nThanks,\nSiddharth Jain",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "dealer_quotation.pdf",
+      "salary_slip.pdf"
+    ]
+  },
+  {
+    "id": "complex_80",
+    "category": "complex",
+    "sender": "meera.pillai@example.com",
+    "subject": "Home Loan Balance Transfer Request",
+    "body": "Dear Loan Department,\n\nI currently hold a home loan with another bank and would like to transfer it to your bank for better interest rates.\n\n- Full Name: Meera Pillai\n- Contact Number: +919876543212\n- Address: 56 Coastal Towers, Kochi\n- Existing Bank: Bank of Atlantis\n- Outstanding Loan Amount: $95000\n- Current Interest Rate: 9.5%\n- Remaining Tenure: 14 years\n- Property Address: 56 Coastal Towers, Kochi\n\nLatest loan statement and property documents are attached.\n\nRegards,\nMeera Pillai",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "loan_statement.pdf",
+      "property_papers.pdf"
+    ]
+  },
+  {
+    "id": "complex_81",
+    "category": "complex",
+    "sender": "varun.malhotra@example.com",
+    "subject": "Joint Home Loan Application with Spouse",
+    "body": "Dear Bank,\n\nMy spouse and I would like to apply for a joint home loan.\n\nApplicant 1:\n- Name: Varun Malhotra\n- Income: $5800/month (Salaried)\n- Employer: Synergy Corp\n\nApplicant 2:\n- Name: Pooja Malhotra\n- Income: $4200/month (Salaried)\n- Employer: BrightEd Pvt Ltd\n\nProperty: 3BHK flat in Gurugram\nProperty Cost: $200000\nRequested Loan Amount: $160000\nPreferred Tenure: 25 years\n\nKindly find both applicants' documents attached.\n\nRegards,\nVarun and Pooja Malhotra",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "applicant1_docs.pdf",
+      "applicant2_docs.pdf",
+      "property_agreement.pdf"
+    ]
+  },
+  {
+    "id": "complex_82",
+    "category": "complex",
+    "sender": "ramesh.chandra@example.com",
+    "subject": "Loan Against Property Application",
+    "body": "Dear Loan Officer,\n\nI would like to apply for a Loan Against Property to fund my daughter's overseas wedding.\n\n- Full Name: Ramesh Chandra\n- Contact Number: +919812000234\n- Address: 8 Riverdale Society, Lucknow\n- Property Type: Self-occupied residential\n- Property Market Value: $260000\n- Requested Loan Amount: $130000\n- Purpose: Family event\n- Tenure: 10 years\n- Monthly Income: $9000 (Self-employed - Retail business)\n\nProperty valuation report and ITRs of last 3 years are attached.\n\nRegards,\nRamesh Chandra",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "valuation_report.pdf",
+      "itr_3yrs.pdf",
+      "property_deed.pdf"
+    ]
+  },
+  {
+    "id": "complex_83",
+    "category": "complex",
+    "sender": "neha.rajput@example.com",
+    "subject": "Top-up Loan Request on Existing Home Loan",
+    "body": "Dear Bank,\n\nI would like to take a top-up on my existing home loan for renovation work.\n\n- Full Name: Neha Rajput\n- Contact Number: +919711122334\n- Existing Home Loan Account: 778899001122\n- Outstanding Principal: $58000\n- Property Current Value: $190000\n- Top-up Amount Requested: $30000\n- Purpose: Home Renovation\n- Preferred Tenure: 7 years\n\nLatest bank statement and renovation estimate attached.\n\nThanks,\nNeha Rajput",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "loan_account_statement.pdf",
+      "renovation_estimate.pdf"
+    ]
+  },
+  {
+    "id": "complex_84",
+    "category": "complex",
+    "sender": "sanjay.patel@example.com",
+    "subject": "NRI Home Loan Inquiry - Property in India",
+    "body": "Dear Bank,\n\nI am an NRI based in Singapore and would like to apply for a home loan to purchase property in India.\n\n- Full Name: Sanjay Patel\n- Contact Number: +6598765432\n- Country of Residence: Singapore\n- Visa Type: Employment Pass\n- Monthly Income: SGD 8500\n- Employer: Pacific Tech Pte Ltd\n- Property Location: Ahmedabad, India\n- Property Cost: $220000\n- Requested Loan: $176000\n- Preferred Tenure: 20 years\n\nPlease let me know required documentation and process for NRI applicants.\n\nRegards,\nSanjay Patel",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "passport_copy.pdf",
+      "employment_letter.pdf",
+      "salary_credit_proof.pdf"
+    ]
+  },
+  {
+    "id": "complex_85",
+    "category": "complex",
+    "sender": "kiran.shetty@example.com",
+    "subject": "Business Loan for Equipment Purchase",
+    "body": "Dear Loan Department,\n\nI run a manufacturing unit and would like to apply for a business loan to purchase new machinery.\n\n- Full Name: Kiran Shetty\n- Business Name: Shetty Industrial Works\n- Business Type: Sole Proprietorship\n- Business Address: Plot 45, MIDC, Pune\n- Annual Turnover (last FY): $480000\n- Years in Business: 9\n- Requested Loan Amount: $60000\n- Purpose: Purchase of CNC machine\n- Preferred Tenure: 5 years\n\nGST returns, ITRs and machine quotation are attached.\n\nRegards,\nKiran Shetty",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "gst_returns.pdf",
+      "itr_3yrs.pdf",
+      "machine_quotation.pdf"
+    ]
+  },
+  {
+    "id": "complex_86",
+    "category": "complex",
+    "sender": "ayush.bansal@example.com",
+    "subject": "Education Loan with Co-borrower",
+    "body": "Dear Bank,\n\nI would like to apply for an education loan with my mother as co-borrower.\n\nApplicant:\n- Name: Ayush Bansal\n- Course: B.Tech Computer Engineering\n- College: National Institute of Technology, Trichy\n- Course Duration: 4 years\n- Total Course Fee: $32000\n- Requested Loan Amount: $30000\n\nCo-borrower:\n- Name: Sunita Bansal\n- Relation: Mother\n- Monthly Income: $4800 (Salaried, Govt. Hospital)\n- Years of Service: 18\n\nKindly process the application and let me know if any further documentation is needed.\n\nRegards,\nAyush Bansal",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "admission_letter.pdf",
+      "fee_structure.pdf",
+      "co_borrower_payslips.pdf"
+    ]
+  },
+  {
+    "id": "complex_87",
+    "category": "complex",
+    "sender": "tarun.singh@example.com",
+    "subject": "Home Loan Refinancing - Reduce EMI",
+    "body": "Dear Bank,\n\nI am looking to refinance my existing home loan to reduce my monthly EMI burden.\n\n- Full Name: Tarun Singh\n- Contact Number: +919812345678\n- Existing Loan Account: 998877665544\n- Outstanding Principal: $112000\n- Current Interest Rate: 9.25%\n- Current Monthly EMI: $1180\n- Remaining Tenure: 16 years\n- Desired New Tenure: 20 years\n\nPlease share the refinancing options available and the documents required.\n\nRegards,\nTarun Singh",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "loan_statement.pdf",
+      "salary_slip.pdf"
+    ]
+  },
+  {
+    "id": "complex_88",
+    "category": "complex",
+    "sender": "preeti.aggarwal@example.com",
+    "subject": "Construction Loan - Disbursement in Stages",
+    "body": "Dear Loan Officer,\n\nI plan to construct a house on my owned plot and need a construction loan with stage-wise disbursement.\n\n- Full Name: Preeti Aggarwal\n- Contact Number: +919876543201\n- Plot Address: Sector 18, Noida\n- Plot Owner: Self\n- Estimated Construction Cost: $140000\n- Requested Loan Amount: $112000\n- Construction Duration: 14 months\n- Preferred Tenure: 18 years\n\nApproved building plan, contractor estimate, and plot ownership papers are attached. Please advise the disbursement schedule and inspection process.\n\nRegards,\nPreeti Aggarwal",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "building_plan.pdf",
+      "contractor_estimate.pdf",
+      "plot_papers.pdf"
+    ]
+  },
+  {
+    "id": "simple_86",
+    "category": "simple",
+    "sender": "asha.khan@example.com",
+    "subject": "Forgot Net Banking Password",
+    "body": "Hi,\n\nI have forgotten my net banking password. Could you please guide me on how to reset it?\n\nThanks,\nAsha Khan",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_87",
+    "category": "simple",
+    "sender": "sumit.roy@example.com",
+    "subject": "ATM Card Stuck in Machine",
+    "body": "Hello,\n\nMy ATM card got stuck in your branch ATM at 5th Avenue. What should I do?\n\nRegards,\nSumit Roy",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_88",
+    "category": "simple",
+    "sender": "geeta.menon@example.com",
+    "subject": "Mobile Banking Login Issue",
+    "body": "Hi,\n\nI am unable to log in to the mobile banking app. It says 'authentication failed' even with the correct password.\n\nThanks,\nGeeta Menon",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_89",
+    "category": "simple",
+    "sender": "rajesh.kumar@example.com",
+    "subject": "Cheque Book Request",
+    "body": "Dear Bank,\n\nPlease send me a new cheque book for my savings account. Account holder: Rajesh Kumar.\n\nThanks,\nRajesh Kumar",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_90",
+    "category": "simple",
+    "sender": "lily.thomas@example.com",
+    "subject": "Not Receiving SMS Alerts",
+    "body": "Hi,\n\nI haven't been receiving transaction SMS alerts for the past week. Please check.\n\nRegards,\nLily Thomas",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_91",
+    "category": "simple",
+    "sender": "akash.dube@example.com",
+    "subject": "Branch Timing Inquiry",
+    "body": "Hello,\n\nWhat are the working hours of your Lajpat Nagar branch on Saturdays?\n\nThanks,\nAkash Dube",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_92",
+    "category": "simple",
+    "sender": "fatima.ali@example.com",
+    "subject": "ATM PIN Reset Request",
+    "body": "Dear Bank,\n\nI need to reset my ATM PIN. Could you tell me the steps to do this online?\n\nRegards,\nFatima Ali",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_93",
+    "category": "simple",
+    "sender": "sourav.banerjee@example.com",
+    "subject": "Account Locked After Failed Login",
+    "body": "Hi,\n\nMy net banking got locked after several failed login attempts. Please help unlock it.\n\nThanks,\nSourav Banerjee",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_94",
+    "category": "simple",
+    "sender": "ishita.verma@example.com",
+    "subject": "Lost Debit Card",
+    "body": "Hello,\n\nI lost my debit card today. Please block it as soon as possible.\n\nRegards,\nIshita Verma",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_95",
+    "category": "simple",
+    "sender": "nikhil.dass@example.com",
+    "subject": "Net Banking Session Timeout Issue",
+    "body": "Hi,\n\nMy net banking session keeps timing out within a minute of activity. Is this normal?\n\nThanks,\nNikhil Dass",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_96",
+    "category": "simple",
+    "sender": "monica.shah@example.com",
+    "subject": "Account Opening Query",
+    "body": "Dear Bank,\n\nWhat is the minimum balance required to open a savings account at your bank?\n\nRegards,\nMonica Shah",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_97",
+    "category": "simple",
+    "sender": "tarun.varma@example.com",
+    "subject": "KYC Status Check",
+    "body": "Hi,\n\nCan you tell me if my KYC documents have been processed and approved?\n\nThanks,\nTarun Varma",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_98",
+    "category": "simple",
+    "sender": "rina.dsouza@example.com",
+    "subject": "Passbook Update Request",
+    "body": "Hello,\n\nMy passbook is full. How can I get a new one issued?\n\nRegards,\nRina D'Souza",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "complex_89",
+    "category": "complex",
+    "sender": "vikas.thakur@example.com",
+    "subject": "Failed UPI Transaction - Amount Debited but Not Received",
+    "body": "Dear Customer Support,\n\nI initiated a UPI payment that failed but the amount has been debited from my account.\n\n- Full Name: Vikas Thakur\n- Account Number: 123456789012\n- Transaction Date: 2025-09-04\n- Transaction Time: 14:35\n- UPI Reference ID: 5678901234567\n- Amount: $250\n- Beneficiary: Anuj Sharma\n- Status: Debited but not credited to beneficiary\n\nKindly process the refund. UPI app screenshot is attached.\n\nRegards,\nVikas Thakur",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "upi_screenshot.png",
+      "account_statement.pdf"
+    ]
+  },
+  {
+    "id": "complex_90",
+    "category": "complex",
+    "sender": "maria.fernandes@example.com",
+    "subject": "Lost Debit Card - Block and Reissue Request",
+    "body": "Dear Bank,\n\nMy debit card was lost while travelling. Please block the card immediately and issue a replacement.\n\n- Full Name: Maria Fernandes\n- Account Number: 998812345678\n- Card Number (last 4 digits): 7842\n- Card Type: Visa Platinum Debit\n- Date of Loss: 2025-09-03\n- Place of Loss: Goa Airport\n- Last Successful Transaction: 2025-09-02 ($45 at FreshMart)\n- Preferred Delivery Address: 23 Rose Villa, Mumbai\n\nKindly confirm once the card is blocked and share the reissue timeline.\n\nRegards,\nMaria Fernandes",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "police_complaint.pdf",
+      "id_proof.pdf"
+    ]
+  },
+  {
+    "id": "complex_91",
+    "category": "complex",
+    "sender": "rohini.deshpande@example.com",
+    "subject": "KYC Update - Address and Phone Number Changes",
+    "body": "Dear Bank,\n\nI would like to update my KYC details due to recent changes in my address and contact number.\n\n- Full Name: Rohini Deshpande\n- Account Number: 445566778899\n- Old Address: 14 Lake View, Bengaluru\n- New Address: 92 Sunrise Apartments, Pune\n- Old Contact: +919812345672\n- New Contact: +919876512345\n- Email: rohini.deshpande@example.com\n\nNew Aadhaar, utility bill and recent passport-size photo are attached.\n\nKindly process the update at the earliest.\n\nRegards,\nRohini Deshpande",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "aadhaar_new.pdf",
+      "utility_bill.pdf",
+      "photo.jpg"
+    ]
+  },
+  {
+    "id": "complex_92",
+    "category": "complex",
+    "sender": "abhinav.mathur@example.com",
+    "subject": "New Savings Account Opening Request",
+    "body": "Dear Bank,\n\nI would like to open a new savings account at your branch with the following details.\n\n- Full Name: Abhinav Mathur\n- Date of Birth: 1995-04-12\n- Contact Number: +919900223344\n- Email: abhinav.mathur@example.com\n- Address: 5 Maple Heights, New Delhi\n- Occupation: Software Engineer\n- Employer: NextGen Tech\n- Monthly Income: $4800\n- Account Type Required: Premium Savings\n- Initial Deposit: $1000\n- Nominee: Mrs. Sunita Mathur (Mother)\n\nPlease share the next steps and required documents in person.\n\nRegards,\nAbhinav Mathur",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "pan_card.pdf",
+      "aadhaar.pdf",
+      "address_proof.pdf"
+    ]
+  },
+  {
+    "id": "complex_93",
+    "category": "complex",
+    "sender": "pranav.iyer@example.com",
+    "subject": "International Debit Card Request for Travel",
+    "body": "Dear Bank,\n\nI will be travelling abroad next month and would like to request an international debit card.\n\n- Full Name: Pranav Iyer\n- Account Number: 778812345099\n- Travel Destination: Germany, France, UK\n- Travel Dates: 2025-10-05 to 2025-10-25\n- Daily ATM Withdrawal Limit Required: $500\n- Daily POS Limit Required: $1500\n- Card Delivery Address: Office address (45 Tech Park, Pune)\n\nPlease activate international usage on my account and confirm the card delivery date.\n\nRegards,\nPranav Iyer",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "passport_copy.pdf",
+      "visa_copy.pdf"
+    ]
+  },
+  {
+    "id": "complex_94",
+    "category": "complex",
+    "sender": "deepa.kulkarni@example.com",
+    "subject": "Cheque Dishonor Notification",
+    "body": "Dear Bank,\n\nI received a cheque dishonor message and would like clarification on the reason.\n\n- Full Name: Deepa Kulkarni\n- Account Number: 220011334455\n- Cheque Number: 100245\n- Cheque Amount: $1200\n- Beneficiary: Springfield Pharmacy\n- Date of Issue: 2025-08-25\n- Date of Dishonor: 2025-08-29\n- Reason Mentioned: Insufficient Funds\n\nMy ledger balance on the dishonor date should have been sufficient. Please investigate and revert.\n\nRegards,\nDeepa Kulkarni",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "cheque_copy.pdf",
+      "account_ledger.pdf"
+    ]
+  },
+  {
+    "id": "complex_95",
+    "category": "complex",
+    "sender": "harsh.vardhan@example.com",
+    "subject": "Multiple Failed ATM Transactions",
+    "body": "Dear Customer Service,\n\nI experienced multiple ATM withdrawal failures yesterday but my account has been debited for all attempts.\n\n- Full Name: Harsh Vardhan\n- Account Number: 332211998877\n- ATM Location: Andheri West, Mumbai\n- Transaction Date: 2025-09-03\n- Failed Attempts: 3\n- Amount Per Attempt: $200\n- Total Debited: $600\n- ATM Reference Numbers: AT4523, AT4524, AT4527\n\nPlease initiate the reversal at the earliest. Mini-statement attached.\n\nRegards,\nHarsh Vardhan",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "mini_statement.pdf"
+    ]
+  },
+  {
+    "id": "complex_96",
+    "category": "complex",
+    "sender": "sunaina.gill@example.com",
+    "subject": "Net Banking Transaction Not Reflected",
+    "body": "Dear Bank,\n\nI made a NEFT transfer via net banking yesterday but it has not been reflected in the beneficiary account or my statement.\n\n- Full Name: Sunaina Gill\n- Account Number: 556677889911\n- Transaction Reference: NEFT2025090345\n- Transaction Date: 2025-09-03 11:20\n- Amount: $3500\n- Beneficiary Account: Maharaj Constructions, IFSC HDFC0001234\n- Beneficiary Bank: HDFC Bank\n\nPlease investigate and confirm the status. Net banking screenshot attached.\n\nRegards,\nSunaina Gill",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "neft_screenshot.png",
+      "transaction_receipt.pdf"
+    ]
+  },
+  {
+    "id": "complex_97",
+    "category": "complex",
+    "sender": "amir.qureshi@example.com",
+    "subject": "Account Closure Request - Pending Items",
+    "body": "Dear Bank,\n\nI would like to close my savings account due to relocation.\n\n- Full Name: Amir Qureshi\n- Account Number: 887766554433\n- Branch: Connaught Place\n- Date of Account Opening: 2017-06-21\n- Reason for Closure: Relocating overseas\n- Existing Balance: $1200\n- Outstanding Items: 1 standing instruction (utility bill)\n- Refund Mode: Manager's cheque\n- Forwarding Address: 18 Greenwood, London, UK\n\nPlease guide me on the closure formalities, especially the standing instruction cancellation.\n\nRegards,\nAmir Qureshi",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "closure_form.pdf",
+      "address_proof.pdf"
+    ]
+  },
+  {
+    "id": "complex_98",
+    "category": "complex",
+    "sender": "natasha.iyer@example.com",
+    "subject": "NRE Account Opening for NRI",
+    "body": "Dear Bank,\n\nI recently moved to Canada for work and would like to open an NRE savings account.\n\n- Full Name: Natasha Iyer\n- Country of Residence: Canada\n- Visa Type: Work Permit\n- Date of Departure from India: 2025-07-10\n- Foreign Address: 24 Lake Shore, Toronto\n- Indian Address (for records): 10 Park Street, Chennai\n- Employer Abroad: Maple Tech Inc.\n- Monthly Income: CAD 7200\n\nPlease share the documents and process for NRE account opening.\n\nRegards,\nNatasha Iyer",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "passport_copy.pdf",
+      "work_permit.pdf"
+    ]
+  },
+  {
+    "id": "complex_99",
+    "category": "complex",
+    "sender": "yogesh.bhatia@example.com",
+    "subject": "Demat Account Linking with Savings Account",
+    "body": "Dear Bank,\n\nI would like to link a demat account with my existing savings account for trading purposes.\n\n- Full Name: Yogesh Bhatia\n- Savings Account Number: 991122334455\n- Demat Provider Preference: In-house bank demat\n- PAN: ABCDE1234F\n- Aadhaar: XXXX-XXXX-2233\n- Annual Income: $42000\n- Investment Experience: Beginner\n- Preferred Plan: Basic\n\nKindly initiate the demat opening and link it to my savings account.\n\nRegards,\nYogesh Bhatia",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "pan_copy.pdf",
+      "income_proof.pdf"
+    ]
+  },
+  {
+    "id": "complex_100",
+    "category": "complex",
+    "sender": "leela.menon@example.com",
+    "subject": "Transaction Limit Increase Request",
+    "body": "Dear Bank,\n\nI would like to request an increase in my net banking transaction limits.\n\n- Full Name: Leela Menon\n- Account Number: 220033445566\n- Current Daily NEFT Limit: $5000\n- Requested Daily NEFT Limit: $20000\n- Current IMPS Limit: $2000\n- Requested IMPS Limit: $10000\n- Reason for Increase: Business payments\n- Average Monthly Inflow: $35000\n\nKindly process the limit increase and confirm. Latest 6-month statement attached.\n\nRegards,\nLeela Menon",
+    "recipients": [],
+    "cc": [],
+    "attachments": [
+      "statement_6months.pdf",
+      "business_proof.pdf"
+    ]
+  },
+  {
+    "id": "simple_99",
+    "category": "simple",
+    "sender": "rohit.malhotra@example.com",
+    "subject": "Home Loan EMI Calculation Query",
+    "body": "Hi,\n\nCould you please tell me the approximate EMI for a home loan of $80,000 with a 20-year tenure?\n\nThanks,\nRohit Malhotra",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
+  },
+  {
+    "id": "simple_100",
+    "category": "simple",
+    "sender": "kavita.iyer@example.com",
+    "subject": "Car Loan Eligibility",
+    "body": "Hello,\n\nI would like to know the basic eligibility criteria for a car loan as a salaried employee.\n\nRegards,\nKavita Iyer",
+    "recipients": [],
+    "cc": [],
+    "attachments": []
   }
 ]

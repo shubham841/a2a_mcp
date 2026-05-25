@@ -1,10 +1,12 @@
 from google.adk.agents import Agent
-from google.adk.models.lite_llm import LiteLlm 
-import os 
+from google.adk.models.lite_llm import LiteLlm
+from dotenv import load_dotenv
+import os
 
+load_dotenv()
 
 model=LiteLlm(
-    model="openrouter/meta-llama/llama-3.3-70b-instruct",
+    model="openrouter/openai/gpt-4o-mini",
     api_key=os.getenv("OPENROUTER_API_KEY")
 )
 

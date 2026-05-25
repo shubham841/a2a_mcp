@@ -6,8 +6,8 @@ from dotenv import load_dotenv
 load_dotenv()
 
 model = LiteLlm(
-    model="gemini-2.5-pro",  # Use Gemini model identifier
-    api_key=os.getenv("GEMINI_API_KEY"),  # Make sure to set this in your .env
+    model="openrouter/openai/gpt-4o-mini",
+    api_key=os.getenv("OPENROUTER_API_KEY"),
 )
 
 

@@ -1,11 +1,19 @@
 from google.adk.agents import Agent
 from google.adk.models.lite_llm import LiteLlm
 import os
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
+
+# Set OpenRouter as the API base for LiteLLM
+os.environ["OPENAI_API_BASE"] = "https://openrouter.ai/api/v1"
+
 from clients.a2a_tool_client import A2AToolClient
 from agents.Email_Reciever_Agent.model_context import parse_email
 
 model = LiteLlm(
-    model="openrouter/meta-llama/llama-3.3-70b-instruct",
+    model="openrouter/openai/gpt-4o-mini",
     api_key=os.getenv("OPENROUTER_API_KEY")
 )
 

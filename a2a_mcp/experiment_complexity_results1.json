@@ -1,0 +1,22 @@
+{
+  "simple": {
+    "count": 73,
+    "avg_latency": 22.52275274931521,
+    "median_latency": 22.603865600001882,
+    "p95_latency": 49.53260481999893,
+    "stddev_latency": 17.613781757767576,
+    "avg_response_size": 488.93150684931504
+  },
+  "complex": {
+    "count": 75,
+    "avg_latency": 21.27293829733273,
+    "median_latency": 22.43539659999078,
+    "p95_latency": 54.33383632000477,
+    "stddev_latency": 19.541475479519498,
+    "avg_response_size": 402.62666666666667
+  },
+  "overall": {
+    "total_requests": 148,
+    "correlation_complexity_latency": -0.03354701753937236
+  }
+}

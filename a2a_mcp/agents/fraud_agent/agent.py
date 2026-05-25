@@ -3,11 +3,22 @@
 from google.adk.agents import Agent
 from google.adk.models.lite_llm import LiteLlm
 import os
+import sys
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
+
+# Set OpenRouter as the API base for LiteLLM
+os.environ["OPENAI_API_BASE"] = "https://openrouter.ai/api/v1"
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+from agents.fraud_agent.mode_context import extract_fraud_details, check_missing_information, log_fraud_report
 
 from clients.a2a_tool_client import A2AToolClient
 
 model = LiteLlm(
-    model="openrouter/openai/gpt-4-turbo",
+    model="openrouter/openai/gpt-4o-mini",
     api_key=os.getenv("OPENROUTER_API_KEY"),
 )
 
@@ -22,30 +33,52 @@ You are the Fraud Reporting Agent.
 
 ---
 
-### WORKFLOW
+### ✅ **STRICT WORKFLOW - FOLLOW EXACTLY**
 
-1. fetch_mcp("http://localhost:12003")
+1. **Extract Fraud Details**
+   - IMMEDIATELY call: extract_fraud_details(email_data)
+   - Pass the entire structured email JSON as input
+   - Wait for the extracted details
 
-2. extract_fraud_details(email_data)
+2. **Check for Missing Information**
+   - IMMEDIATELY call: check_missing_information(fraud_details)
+   - Pass the extracted details from step 1
+   - Wait for the completeness check result
 
-3. check_missing_information(fraud_details)
-
-4. If complete:
-      → log_fraud_report
-      → Return: "Fraud report logged successfully"
-
-5. If missing:
-      → Return missing fields to Email Categorizer
+3. **Save to Database**
+   - If is_complete is TRUE:
+     - IMMEDIATELY call: log_fraud_report(fraud_details)
+     - This MUST be called to save the fraud report to the database
+     - Return: "Fraud report logged successfully to database"
+   
+   - If is_complete is FALSE:
+     - Return: "Missing fields: [list the missing fields]"
 
 ---
 
-### RULES
+### ⚠️ CRITICAL RULES
 
-- Always use tools
-- Do not manually extract
-- Follow strict sequence
+- You MUST call extract_fraud_details first
+- You MUST call check_missing_information second
+- You MUST call log_fraud_report if all fields are complete
+- Do NOT skip any steps
+- Do NOT manually process data
+- Always use the tools provided
+
+---
+
+### 📝 **Expected Input**
+Structured JSON with: sender, subject, body, attachments
+
+### 📤 **Expected Output**
+Either:
+- "Fraud report logged successfully to database"
+- "Missing fields: [field names]"
+
 """,
     tools=[
-        a2a_client.fetch_mcp
+        extract_fraud_details,
+        check_missing_information,
+        log_fraud_report
     ]
 )

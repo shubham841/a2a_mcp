@@ -1,20 +1,22 @@
 from google.adk.agents import Agent
 from google.adk.models.lite_llm import LiteLlm
 import os
-# from model_context import extract_application_details,log_credit_card_application,check_missing_information
-from clients.a2a_tool_client import A2AToolClient
-import os
 import sys
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
+
+# Set OpenRouter as the API base for LiteLLM
+os.environ["OPENAI_API_BASE"] = "https://openrouter.ai/api/v1"
+
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 from agents.credit_application_agent.model_context import extract_application_details,log_credit_card_application,check_missing_information
 
 model = LiteLlm(
-    model="openrouter/openai/gpt-4-turbo",
+    model="openrouter/openai/gpt-4o-mini",
     api_key=os.getenv("OPENROUTER_API_KEY"),
-
 )
-
-a2a_client = A2AToolClient()
 
 Credit_Application_Agent = Agent(
     name="Credit_Application_Agent",
@@ -76,6 +78,6 @@ Strictly follow the defined sequence: fetch MCP → extract details → check co
 
 """,
 tools=[
-a2a_client.fetch_mcp,extract_application_details,check_missing_information,log_credit_card_application
+extract_application_details,check_missing_information,log_credit_card_application
 ]
 )

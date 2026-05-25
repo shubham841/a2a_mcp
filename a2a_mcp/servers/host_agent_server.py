@@ -19,18 +19,18 @@ from dotenv import load_dotenv
 load_dotenv()
 
 model = LiteLlm(
-    model="openrouter/openai/gpt-4-turbo",
+    model="openrouter/openai/gpt-4o-mini",
     api_key=os.getenv("OPENROUTER_API_KEY"),
 )
 a2a_client = A2AToolClient()
 
-a2a_client.add_remote_agent("http://localhost:10020")  # Dad Joke Agent
-# a2a_client.add_remote_agent("http://localhost:10021")  # Email Agent
-# a2a_client.add_remote_agent("http://localhost:10023")  # Tech trend agent 
-a2a_client.add_remote_agent("http://localhost:10024")
-a2a_client.add_remote_agent("http://localhost:10025")
-a2a_client.add_remote_agent("http://localhost:10026")
-a2a_client.add_remote_agent("http://localhost:10027")
+a2a_client.add_remote_agent("http://localhost:10025")  # Email Receiver Agent
+a2a_client.add_remote_agent("http://localhost:10026")  # Email Categorizer Agent
+a2a_client.add_remote_agent("http://localhost:10027")  # Credit Application Agent
+a2a_client.add_remote_agent("http://localhost:10028")  # Fraud Reporting Agent
+a2a_client.add_remote_agent("http://localhost:10029")  # FAQ Agent
+a2a_client.add_remote_agent("http://localhost:10030")  # Loan Inquiry Agent
+a2a_client.add_remote_agent("http://localhost:10031")  # Banking Support Agent
 from google.adk.tools import ToolContext
 
 # root_agent = Agent(
@@ -178,25 +178,16 @@ You are an intelligent AI Orchestrator Agent responsible for routing tasks to sp
     ]
 )
 
-def create_host_agent_server(host="localhost", port=10022,mcp_url=None):
-    
+def create_host_agent_server(host="localhost", port=10022, mcp_url=None):
+
     return create_agent_a2a_server(
         agent=root_agent,
         name="AI Task Orchestrator",
         description="Routes and manages tasks across remote A2A agents dynamically.",
         skills=[
             AgentSkill(
-                id="orchestrate_tasks",
                 name="Orchestrate Tasks to Remote Agents",
                 description="Understands user intent and delegates tasks to the most appropriate remote A2A agents.",
-                tags=["orchestrator", "multi-agent", "delegation", "controller", "router"],
-                examples=[
-                    "Tell me a dad joke",
-                    "Analyze trends using specialized agents",
-                    "Find what's trending and generate a summary",
-                    "Which agents are currently available?",
-                    "Can you complete this task using other agents?",
-                ],
             )
         ],
         host=host,
@@ -205,3 +196,7 @@ def create_host_agent_server(host="localhost", port=10022,mcp_url=None):
         artifact_name="delegation_result",
         mcp_url=mcp_url
     )
+
+if __name__ == "__main__":
+    server = create_host_agent_server()
+    uvicorn.run(server, host="localhost", port=10022)
